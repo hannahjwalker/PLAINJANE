@@ -11,7 +11,7 @@
   <title>PLAINJANE - Inspiration Board</title>
 
   <!-- AI Use Disclosure:
-  Claude (free version) helped with HTML layout and CSS suggestions.
+  Claude (free version) helped with HTML layout, CSS suggestions, and java script code. 
   I developed the concept, selected the design, and reviewed the code. -->
 
   <!-- Bootstrap 5.3.8 - DO NOT DELETE -->
@@ -43,22 +43,22 @@
     <section class="add-section">
       <h2>Add Inspiration</h2>
 
-      <form>
+      <form id="inspirationForm">
         <div class="mb-3">
           <label for="imageUrl" class="form-label">Image URL</label>
           <input type="url" id="imageUrl" class="form-control"
-            placeholder="Paste an image link">
+            placeholder="Paste an image link" required>
         </div>
 
         <div class="mb-3">
           <label for="imageTitle" class="form-label">Image Title</label>
           <input type="text" id="imageTitle" class="form-control"
-            placeholder="Name your inspiration">
+            placeholder="Name your inspiration" required>
         </div>
 
         <div class="mb-3">
           <label for="imageCategory" class="form-label">Category</label>
-          <select id="imageCategory" class="form-select">
+          <select id="imageCategory" class="form-select" required>
             <option selected>Choose a category</option>
             <option>Photography</option>
             <option>Art</option>
@@ -68,9 +68,7 @@
           </select>
         </div>
 
-        <button type="button" class="btn btn-dark">
-          Add to Board
-        </button>
+      <button type="submit" class="btn btn-dark">Add to Board</button>
       </form>
     </section>
 
@@ -139,5 +137,6 @@
     <p>PLAINJANE. | Collect what inspires you.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
