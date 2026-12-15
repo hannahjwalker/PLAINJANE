@@ -1,0 +1,105 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+body {
+  background-color: #f8f4ef;
+  color: #302b29;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  background-color: #e9d9d2;
+  padding: 20px 0;
+}
+
+.navbar-brand {
+  color: #302b29;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.intro {
+  text-align: center;
+  padding: 70px 20px 50px;
+}
+
+.intro h1 {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.intro p {
+  font-size: 18px;
+  color: #766b66;
+}
+
+
+.add-section {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 650px;
+  margin: 0 auto 60px;
+}
+
+.add-section h2,
+.gallery-section h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+
+.form-control,
+.form-select {
+  border: 1px solid #d8c8c0;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+
+.btn-dark {
+  background-color: #302b29;
+  border: none;
+  padding: 10px 22px;
+}
+
+.btn-dark:hover {
+  background-color: #76615a;
+}
+
+.gallery-section {
+  padding-bottom: 60px;
+}
+
+#categoryFilter {
+  max-width: 250px;
+}
+
+footer {
+  background-color: #e9d9d2;
+  padding: 20px;
+  color: #766b66;
+}
+
+
+@media (max-width: 576px) {
+  .intro {
+    padding: 45px 15px 35px;
+  }
+
+  .intro h1 {
+    font-size: 32px;
+  }
+
+  .add-section {
+    padding: 20px;
+  }
+}
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}

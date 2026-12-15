@@ -1,0 +1,143 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Save and organize your creative inspiration.">
+  <meta name="author" content="Hannah Walker">
+
+  <title>PLAINJANE - Inspiration Board</title>
+
+  <!-- AI Use Disclosure:
+  Claude (free version) helped with HTML layout and CSS suggestions.
+  I developed the concept, selected the design, and reviewed the code. -->
+
+  <!-- Bootstrap 5.3.8 - DO NOT DELETE -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
+
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#">PLAINJANE.</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <h1>Your Inspiration Board</h1>
+      <p>Collect the things that make you unique.</p>
+    </section>
+
+    <section class="add-section">
+      <h2>Add Inspiration</h2>
+
+      <form>
+        <div class="mb-3">
+          <label for="imageUrl" class="form-label">Image URL</label>
+          <input type="url" id="imageUrl" class="form-control"
+            placeholder="Paste an image link">
+        </div>
+
+        <div class="mb-3">
+          <label for="imageTitle" class="form-label">Image Title</label>
+          <input type="text" id="imageTitle" class="form-control"
+            placeholder="Name your inspiration">
+        </div>
+
+        <div class="mb-3">
+          <label for="imageCategory" class="form-label">Category</label>
+          <select id="imageCategory" class="form-select">
+            <option selected>Choose a category</option>
+            <option>Photography</option>
+            <option>Art</option>
+            <option>Fashion</option>
+            <option>Design</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <button type="button" class="btn btn-dark">
+          Add to Board
+        </button>
+      </form>
+    </section>
+
+    <section class="gallery-section">
+      <h2>My Collection</h2>
+
+      <label for="categoryFilter">Browse by category:</label>
+      <select id="categoryFilter" class="form-select">
+        <option>All</option>
+        <option>Photography</option>
+        <option>Art</option>
+        <option>Fashion</option>
+        <option>Design</option>
+        <option>Other</option>
+      </select>
+
+      
+<div class="row mt-4" id="inspirationGallery">
+  <div class="col-12 col-sm-6 col-lg-3 mb-4">
+    <div class="card h-100">
+     <img src="images/photography.jpg.jpg"
+  class="card-img-top" alt="Scenic landscape photography">
+      <div class="card-body">
+        <h3 class="card-title h5">Valley Winds</h3>
+        <p class="card-text">Photography</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-sm-6 col-lg-3 mb-4">
+    <div class="card h-100">
+     <img src="images/art.jpg.jpg" class="card-img-top" alt="Art supplies">
+      <div class="card-body">
+        <h3 class="card-title h5">Creative Space</h3>
+        <p class="card-text">Art</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-sm-6 col-lg-3 mb-4">
+    <div class="card h-100">
+      <img src="images/fashion.jpg.jpg" class="card-img-top" alt="Fashion inspo">
+      <div class="card-body">
+        <h3 class="card-title h5">Everyday Style</h3>
+        <p class="card-text">Fashion</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-sm-6 col-lg-3 mb-4">
+    <div class="card h-100">
+      <img src="images/design.jpg.jpg" class="card-img-top" alt="Creative workspace">
+      <div class="card-body">
+        <h3 class="card-title h5">Little Details</h3>
+        <p class="card-text">Design</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+    </section>
+
+  </main>
+
+  <footer class="text-center">
+    <p>PLAINJANE. | Collect what inspires you.</p>
+  </footer>
+
+</body>
+</html>
